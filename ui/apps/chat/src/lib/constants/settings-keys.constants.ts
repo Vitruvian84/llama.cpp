@@ -5,6 +5,8 @@
  * in settings field configurations to ensure consistency.
  */
 export const SETTINGS_KEYS = {
+	AGENTIC_AUTO_COMPACT: 'agenticAutoCompact',
+	AGENTIC_AUTO_COMPACT_BUDGET_PERCENT: 'agenticAutoCompactBudgetPercent',
 	AGENTIC_MAX_TURNS: 'agenticMaxTurns',
 	ALWAYS_SHOW_MESSAGE_STATS: 'alwaysShowMessageStats',
 	API_KEY: 'apiKey',
@@ -84,8 +86,6 @@ export const SETTINGS_KEYS = {
 	TOP_K: 'top_k',
 	TOP_P: 'top_p',
 	TYP_P: 'typ_p',
-	// General
-	USE_HUGGING_FACE_HUB: 'useHuggingFaceHub',
 	// Voice
 	VOICE_AUTO_GAIN: 'voiceAutoGain',
 	VOICE_BOOST: 'voiceBoost',

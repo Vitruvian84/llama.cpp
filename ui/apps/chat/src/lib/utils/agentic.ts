@@ -499,7 +499,7 @@ const toolCallsParseCache = new Map<string, ApiChatCompletionToolCall[]>();
  * Memoized: the same JSON string is re-parsed on every render during
  * streaming, which is wasted CPU since tool calls don't change mid-stream.
  */
-function parseToolCalls(toolCallsJson?: string): ApiChatCompletionToolCall[] {
+export function parseToolCalls(toolCallsJson?: string): ApiChatCompletionToolCall[] {
 	if (!toolCallsJson) return [];
 
 	const cached = toolCallsParseCache.get(toolCallsJson);
@@ -551,7 +551,10 @@ export function hasAgenticContent(
  */
 export function isSectionExpandedByDefault(
 	section: AgenticSection,
-	{ executingToolCallId, showWorkInProgress }: {
+	{
+		executingToolCallId,
+		showWorkInProgress
+	}: {
 		executingToolCallId?: string | null;
 		showWorkInProgress: boolean;
 	}

@@ -1,6 +1,7 @@
 #pragma once
 
-#include "common.cuh"
+#include "common-context.cuh"
+#include "mm.cuh"
 
 // GP100 (sm_60) fp16 matrix-vector path for batch-size-1 K-quant matmuls. See mmvq-gp100.cu.
 // fusion: nullptr, or a plain gate/up/SWIGLU fusion (src0 = ffn_up, fusion->gate = ffn_gate, dst = the GLU output)

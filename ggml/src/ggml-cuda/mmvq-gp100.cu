@@ -14,6 +14,10 @@
 //
 // Device code is compiled for sm_60 only, so every other architecture's SASS is unchanged.
 
+#include "common-arch.cuh"
+#include "common-float.cuh"
+#include "common-math.cuh"
+#include "common-reduce.cuh"
 #include "mmvq-gp100.cuh"
 #include "unary.cuh"
 
